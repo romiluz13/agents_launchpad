@@ -1,1 +1,12 @@
 node_modules
+
+# Environments
+-.env # IMPORTANT: Normally ignored, but keeping for private Replit import
++.env # Always ignore env files in public repos!
++.env.*
+!.env.example
+.venv/
+env/
+venv/
+
+.pytest_cache/
