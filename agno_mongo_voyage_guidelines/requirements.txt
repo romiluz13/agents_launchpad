@@ -1,0 +1,17 @@
+agno
+openai
+pymongo
+voyageai
+fastapi[standard]
+python-dotenv
+aiofiles
+# For PDF knowledge base example
+pypdf
+# For running the playground server
+uvicorn
+# Optional: for local development and debugging
+rich
+# Added for specific tools
+yfinance
+python-docx
+duckduckgo-search 
