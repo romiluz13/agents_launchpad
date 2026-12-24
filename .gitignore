@@ -10,3 +10,9 @@ env/
 venv/
 
 .pytest_cache/
+
+.env
+.env.*
+!.env.example
+uploaded_files/
+.wwebjs_auth/
